@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hubungi Tania Ramadhani lewat form, email, WhatsApp, atau Instagram.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<title>Contact | Portfolio Tania</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>.social li{display:flex;flex-direction:column;align-items:flex-start}</style>
+</head>
+<body data-page="contact">
+<header class="nav">
+  <a class="brand" href="index.html">Tania<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <ul class="menu" id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html" class=active>Contact</a></li></ul>
+  <button class="theme" id="theme" aria-label="Ganti tema">Mode gelap</button>
+</header>
+<main>
+<section class="container">
+  <h2 class="title">Hubungi saya</h2>
+  <div class="two">
+    <form class="card" id="form" novalidate>
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" type="text" autocomplete="name"><small class="err" data-for="nama"></small>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email"><small class="err" data-for="email"></small>
+      <label for="subjek">Subjek</label>
+      <input id="subjek" name="subjek" type="text"><small class="err" data-for="subjek"></small>
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" rows="5"></textarea><small class="err" data-for="pesan"></small>
+      <button class="btn primary" type="submit">Kirim lewat email</button>
+      <p class="ok" id="ok" role="status" hidden>Aplikasi email dibuka. Tekan Kirim di sana untuk mengirim pesan.</p>
+    </form>
+    <div class="card">
+      <h3>Media sosial</h3>
+      <ul class="social">
+        <li><b>Email</b><a href="mailto:taniarmdhani10@gmail.com">taniarmdhani10@gmail.com</a></li>
+        <li><b>WhatsApp</b><a href="https://wa.me/6283117406945">083117406945</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/tniarmdnii_">@tniarmdnii_</a></li>
+        <li class="gh" hidden><b>GitHub</b><a class="gh-url" href="#">Lihat profil GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <p>&copy; 2026 Tania Ramadhani. Dibuat untuk UAS Desain Web.</p>
+  <p><a class="gh" href="#" hidden>GitHub</a> <a href="contact.html">Hubungi saya</a></p>
+</footer>
+<button class="totop" id="totop" aria-label="Kembali ke atas">&uarr;</button>
+<script src="js/script.js"></script>
+</body>
+</html>

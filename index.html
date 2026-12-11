@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portofolio Tania Ramadhani, mahasiswa Manajemen Informatika AMIK ITMI Medan. Proyek website, keahlian, dan kontak.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<title>Home | Portfolio Tania</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.foto{margin:0 auto;text-align:center;max-width:100%}
+.foto .bulat{position:relative;width:320px;max-width:100%;aspect-ratio:4/5;margin:0 auto;border-radius:24px;overflow:hidden;background:var(--card);border:8px solid var(--card);box-shadow:var(--shadow);display:grid;place-items:center}
+.foto .bulat span{font-size:4.5rem;font-weight:800;color:var(--accent)}
+.foto .bulat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.foto figcaption{margin-top:18px;color:var(--muted)}
+.foto figcaption b{display:block;color:var(--text);font-size:1.35rem}
+.hero h1{font-family:"Dancing Script",cursive;font-weight:700;font-size:clamp(2.8rem,7vw,5rem);letter-spacing:0;line-height:1.15;margin-bottom:.15em}
+@media(min-width:861px){.grid3{grid-template-columns:1fr 1fr}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body data-page="index">
+<header class="nav">
+  <a class="brand" href="index.html">Tania<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <ul class="menu" id="menu"><li><a href="index.html" class=active>Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <button class="theme" id="theme" aria-label="Ganti tema">Mode gelap</button>
+</header>
+<main>
+<section class="hero container">
+  <div class="hero-text">
+    <p class="welcome" data-text="Welcome to my portfolio" aria-label="Welcome to my portfolio"><span></span><i class="type-caret" aria-hidden="true"></i></p>
+    <p class="chip">Mahasiswa Semester III</p>
+    <h1>Tania Ramadhani</h1>
+    <p style="font-size:1.4rem;font-weight:600;color:var(--accent);margin:0">Membangun website yang rapi dan mudah dipakai.</p>
+    <p class="lead">Saya mahasiswa Manajemen Informatika di AMIK ITMI Medan yang sedang mendalami pengembangan web. Saya senang mengubah ide menjadi tampilan yang bersih, responsif, dan nyaman digunakan.</p>
+    <div class="actions">
+      <a class="btn primary" href="CV-Tania-Ramadhani.pdf" download>Download CV</a>
+      <a class="btn" href="about.html">Tentang saya</a>
+      <a class="btn ghost" href="contact.html">Hubungi saya</a>
+    </div>
+  </div>
+  <figure class="foto gcard" id="gcard">
+    <div class="gc-tilt">
+      <div class="gc-photo"><span aria-hidden="true">TR</span><img src="images/profile.jpg" alt="Foto Tania Ramadhani" onerror="this.remove()"></div>
+      <figcaption class="gc-info"><div><b>Tania Ramadhani</b><span>Web Developer</span></div><em class="gc-live"><i></i>Semester III</em></figcaption>
+      <i class="gc-glare"></i>
+    </div>
+  </figure>
+</section>
+<section class="container stats reveal">
+  <div class="card"><b data-count="3">0</b><span>Semester ditempuh</span></div>
+  <div class="card"><b data-count="4">0</b><span>Proyek pilihan</span></div>
+  <div class="card"><b data-count="3">0</b><span>Bahasa utama: HTML, CSS, JS</span></div>
+</section>
+<section class="container">
+  <h2 class="title">Proyek pilihan</h2>
+  <div class="grid3">
+    <article class="card hov proj"><h3>LUNARA Food &amp; Drinks</h3><p>Website pemesanan makanan dan minuman.</p><p class="tags">HTML, CSS, JavaScript</p></article>
+    <article class="card hov proj"><h3>NOVERA</h3><p>Website perpustakaan novel digital.</p><p class="tags">HTML, CSS, JavaScript</p></article>
+    <article class="card hov proj"><h3>Tinta Malam</h3><p>Website novel modern untuk tugas Desain Web.</p><p class="tags">HTML, CSS, JavaScript</p></article>
+    <article class="card hov proj"><h3>Smart Calculator</h3><p>Pembuatan aplikasi kalkulator dalam bentuk APK.</p><p class="tags">Android, APK</p></article>
+  </div>
+  <div class="cta"><h2>Punya ide website?</h2><a class="btn" href="contact.html">Kirim pesan</a></div>
+</section>
+</main>
+<footer class="footer">
+  <p>&copy; 2026 Tania Ramadhani. Dibuat untuk UAS Desain Web.</p>
+  <p><a class="gh" href="#" hidden>GitHub</a> <a href="contact.html">Hubungi saya</a></p>
+</footer>
+<button class="totop" id="totop" aria-label="Kembali ke atas">&uarr;</button>
+<script src="js/script.js"></script>
+</body>
+</html>
